@@ -7,3 +7,4 @@ flask
 tensorflow
 matplotlib
 pydot
+streamlit
